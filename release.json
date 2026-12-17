@@ -1186,20 +1186,20 @@
   ],
   "files": [
     "index.html",
-    "game.9ffa2bcab0e48c47.js",
-    "game.692fb5d04dc17473.wasm",
+    "game.e1744ac092eb2ee1.js",
+    "game.1e44bd906d89a32d.wasm",
     "game.b4d2e1ac68a2f620.data",
     "THIRD-PARTY-NOTICES.txt"
   ],
   "mapping": {
     "index.data": "game.b4d2e1ac68a2f620.data",
-    "index.wasm": "game.692fb5d04dc17473.wasm",
-    "index.js": "game.9ffa2bcab0e48c47.js"
+    "index.wasm": "game.1e44bd906d89a32d.wasm",
+    "index.js": "game.e1744ac092eb2ee1.js"
   },
   "files_sha256": {
-    "index.html": "7bd750d617c693073331c0ebe9ec1c9693366af8d6d77730f15b6395c3406975",
-    "game.9ffa2bcab0e48c47.js": "9ffa2bcab0e48c47ac039ed24e2458125bf6e820804ddb58acc75f305a1d918e",
-    "game.692fb5d04dc17473.wasm": "692fb5d04dc17473aa8e7252edf06d6f613284205d231aaf7987b7ede18c965f",
+    "index.html": "c915cfce6ec10d14040c28f796961aea69af78e92f3c0caff722564f2102e32c",
+    "game.e1744ac092eb2ee1.js": "e1744ac092eb2ee1bf65234bdee64eddd18eb79e1bf70bb3fbe3f31ef2277195",
+    "game.1e44bd906d89a32d.wasm": "1e44bd906d89a32dbc79fc3d9fdd98fd7dcaeb3fddcf1886f98759b7121f64dc",
     "game.b4d2e1ac68a2f620.data": "b4d2e1ac68a2f6206a9a3fe31a8d19d8086377eda904af7e37a3d875eefa87b6",
     "THIRD-PARTY-NOTICES.txt": "c31aa2dd64105a26cfd1e64ea7d7f1d934dc3b5d6396da3fa289030d686846aa"
   }
